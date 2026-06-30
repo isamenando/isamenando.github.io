@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>AVA Triage Briefs</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap');
+  :root { --bg:#0A0A0F; --card:#13131A; --border:rgba(255,255,255,0.07); --text:#F2F2F7; --muted:#8E8E93; --blue:#007AFF; --green:#34C759; }
+  * { box-sizing: border-box; margin:0; padding:0; }
+  body { font-family:'Inter',-apple-system,sans-serif; background:var(--bg); color:var(--text); min-height:100vh; display:flex; flex-direction:column; align-items:center; justify-content:center; padding:48px 24px; }
+  .logo { font-size:36px; margin-bottom:16px; }
+  h1 { font-size:28px; font-weight:800; letter-spacing:-0.03em; margin-bottom:8px; }
+  .sub { color:var(--muted); font-size:14px; margin-bottom:40px; }
+  .list { width:100%; max-width:540px; display:flex; flex-direction:column; gap:12px; }
+  a.brief-card {
+    display:flex; align-items:center; justify-content:space-between; gap:16px;
+    background:var(--card); border:1px solid var(--border); border-radius:14px;
+    padding:18px 20px; text-decoration:none; transition:border-color 0.2s;
+  }
+  a.brief-card:hover { border-color:rgba(255,255,255,0.18); }
+  .brief-info .title { font-size:15px; font-weight:600; color:var(--text); margin-bottom:4px; }
+  .brief-info .date { font-size:12px; color:var(--muted); }
+  .arrow { color:var(--muted); font-size:18px; }
+  .badge { font-size:10px; font-weight:700; text-transform:uppercase; letter-spacing:0.08em; background:rgba(52,199,89,0.15); color:var(--green); border-radius:100px; padding:3px 8px; }
+  footer { margin-top:48px; font-size:12px; color:var(--muted); }
+</style>
+</head>
+<body>
+  <div class="logo">📋</div>
+  <h1>AVA Triage Briefs</h1>
+  <p class="sub">Deployment summaries for the RDA Triage Team</p>
+  <div class="list">
+    <a class="brief-card" href="./deploy-2.22.2925-triage-brief.html">
+      <div class="brief-info">
+        <div class="title">Prod-Live Deployment 2.22.2925</div>
+        <div class="date">June 29, 2026 · West &amp; East2</div>
+      </div>
+      <div style="display:flex;align-items:center;gap:10px;">
+        <span class="badge">Latest</span>
+        <span class="arrow">›</span>
+      </div>
+    </a>
+  </div>
+  <footer>isamenando.github.io · AVA RDA Triage Team</footer>
+</body>
+</html>
